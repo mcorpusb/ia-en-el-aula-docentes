@@ -4,7 +4,6 @@ title: "Vibe Coding Educativo"
 parent: "Bloque 4: Evaluación y Personalización"
 nav_order: 4
 has_toc: true
-nav_exclude: true
 ---
 
 # Vibe Coding Educativo

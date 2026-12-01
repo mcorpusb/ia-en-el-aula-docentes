@@ -22,6 +22,8 @@ Este espacio reúne materiales de formación docente en inteligencia artificial 
 - [Bloque 2 · Prompting avanzado y gestión documental]({{ '/bloque2.html' | relative_url }})
 - [Bloque 3 · Generación multimodal]({{ '/bloque3.html' | relative_url }})
 
+- [Bloque 4 · Evaluación y personalización]({{ '/bloque4.html' | relative_url }})
+
 ## Qué encontrarás
 
 - Una introducción clara a la inteligencia artificial generativa.
